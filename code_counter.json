@@ -1,0 +1,23 @@
+{
+  "exclude_folders": [
+    "node_modules",
+    ".git",
+    "__pycache__",
+    ".venv",
+    "venv",
+    ".env",
+    "dist",
+    "build",
+    ".idea",
+    ".vscode",
+    "target",
+    "bin",
+    "obj"
+  ],
+  "exclude_files": [
+    "sx12*.h",
+    "*.min.js",
+    "*.min.css"
+  ]
+}
+
